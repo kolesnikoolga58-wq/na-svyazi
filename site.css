@@ -6,3 +6,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.phone{transform:translateX(-50%) rotate(13deg)}}
 .v-page{--v-canvas:#f6f7f5;--v-ink:#252525;--v-accent:#ffdc36;--v-font-text:Golos,Arial,sans-serif;--v-font-display:Wix,Golos,sans-serif;background:var(--v-canvas);color:var(--v-ink);font:16px/1.6 Golos,Arial,sans-serif}
 @media(max-width:600px){.hero-help,.trust p{font-size:13px}.location,.problem-tabs button{font-size:14px}.answer-actions .button,.screen-price .button,.contact-note .button{font-size:14px}}
+.scene-note{left:50%;top:28px;transform:translateX(-50%);text-align:center;white-space:nowrap}@media(max-width:900px){.scene-note{display:none}}
